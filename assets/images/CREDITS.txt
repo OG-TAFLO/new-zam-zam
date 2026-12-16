@@ -1,0 +1,49 @@
+Demo images
+===========
+
+These are illustrative demo photos, not photos of New Zam Zam products.
+Replace them with shop-owned product photos before using the catalogue to sell.
+Images were downloaded unmodified from Wikimedia Commons; names were changed
+for this project. Follow each listed license if reusing the files elsewhere.
+
+demo-gulab-jamun.jpg
+  "Gulab Jamun 1" by Gaurav Dhwaj Khadka
+  https://commons.wikimedia.org/wiki/File:Gulab_Jamun_1.jpg
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+demo-rasmalai.jpg
+  "Rasa malai" by Subhransuphotography
+  https://commons.wikimedia.org/wiki/File:Rasa_malai.jpg
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+demo-kaju-katli.jpg
+  "Kaju katli, photographed in West Bengal, India, February 10, 2024"
+  by Billjones94
+  https://commons.wikimedia.org/wiki/File:Kaju_katli,_photographed_in_West_Bengal,_India,_February_10,_2024.jpg
+  CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+demo-mithai-platter.jpg
+  "Assorted Indian mithai plate with motichoor laddu, khajur pak, kaju katli,
+  mawa bati, anjeer roll, and balushahi in Vidisha, India 02" by Dev Jadiya
+  https://commons.wikimedia.org/wiki/File:Assorted_Indian_mithai_plate_with_motichoor_laddu,_khajur_pak,_kaju_katli,_mawa_bati,_anjeer_roll,_and_balushahi_in_Vidisha,_India_02.jpg
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+demo-laddu.jpg
+  "Laddu 2" by Ramesh Kunnappully
+  https://commons.wikimedia.org/wiki/File:Laddu_2.jpg
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+demo-chocolate-cake.jpg
+  "Chocolate fudge cake" by Tracy Hunter
+  https://commons.wikimedia.org/wiki/File:Chocolate_fudge_cake.jpg
+  CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+demo-biscuits.jpg
+  "Griffin's sampler biscuits alluring assortment" by Bycroft Boy
+  https://commons.wikimedia.org/wiki/File:Griffin%27s_sampler_biscuits_alluring_assortment.jpg
+  CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+demo-assorted-bread.jpg
+  "Assorted bread" by Helge Höpfner (originally uploaded by Klaus Höpfner)
+  https://commons.wikimedia.org/wiki/File:Assorted_bread.jpg
+  CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
